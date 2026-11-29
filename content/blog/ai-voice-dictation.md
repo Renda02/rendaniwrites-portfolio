@@ -1,7 +1,7 @@
 ---
 date: 2026-10-10
 draft: true
-title: "Why I use voice dictation over typing into AI"
+title: "Why I use voice dictation over typing into an AI assistant"
 description: "How voice dictation lets me explain ideas to AI without filtering what I include."
 tags: ["ai", "productivity", "voice-dictation"]
 ---
