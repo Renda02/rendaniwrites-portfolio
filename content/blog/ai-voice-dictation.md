@@ -2,7 +2,7 @@
 date: 2026-10-10
 draft: true
 title: "Why I use voice dictation over typing into an AI assistant"
-description: "How voice dictation lets me explain ideas to AI without filtering what I include."
+description: "How voice dictation lets me give my AI assistant more context without filtering."
 tags: ["ai", "productivity", "voice-dictation"]
 ---
 
@@ -16,11 +16,16 @@ You normally speak at about 125 words per minute. When copying text on a compute
 
 So when you speak out loud into voice dictation, you speak nearly four times faster than you copy, and more than six times faster than you compose.
 
-The gap is where you decide, often without noticing, what's worth typing out and what isn't. The filtering is the real cost.
+The gap is where you decide, often without noticing, what's worth typing out and what isn't. Filtering and editing too early are the real cost.
 
 When I dictate, I find that I don't edit too early. The context and my style come through more naturally.
 
-I built a study plan this way. I talked through what I wanted to achieve and the timeline I had. When I type a plan like that, I tend to trim as I go. With voice, I got the whole plan out.
+## What I've built with voice dictation
+
+Both started by dictating into my AI assistant:
+
+- **Study plan**: I talked through what I wanted to achieve and the timeline I had. When I type a plan like that, I tend to edit too soon. With voice, I got the whole plan out.
+- **GitHub Actions practice project**: I talked through what the workflow needed to do. It came together quickly, and I spent less time editing because I gave more context early on.
 
 ## When to use voice dictation
 
